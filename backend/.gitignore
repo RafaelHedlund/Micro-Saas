@@ -1,0 +1,55 @@
+# =========================
+# ENV / SECRETS
+# =========================
+.env
+.env.*
+backend/.env
+frontend/.env
+frontend/.env.*
+
+# =========================
+# LOGS
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =========================
+# DEPENDENCIES
+# =========================
+node_modules/
+
+# =========================
+# BUILDS
+# =========================
+dist/
+dist-ssr/
+build/
+.out/
+.vercel/
+.netlify/
+
+# =========================
+# LOCAL / TEMP
+# =========================
+*.local
+.cache/
+.tmp/
+
+# =========================
+# EDITORS / OS
+# =========================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
